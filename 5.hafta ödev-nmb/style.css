@@ -1,0 +1,228 @@
+
+
+
+
+/* GENEL STİLLER */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; 
+}
+
+/* HEADER STİLLERİ */
+header {
+    background-color: #5a3e5c; 
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.sepet-ozet button {
+    background-color: #e64980; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 15px;
+}
+
+/* ÜRÜN LİSTESİ DÜZENİ */
+.urun-listesi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ÜRÜN KARTLARI STİLİ */
+.urun-kart {
+    background-color: white;
+    border: 1px solid #e0e0e0; 
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.urun-kart img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.fiyat {
+    color: #cc0066; 
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.sepete-ekle-btn {
+    background-color: #f783ac; 
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.sepete-ekle-btn:hover {
+    background-color: #e64980; 
+}
+
+/* FOOTER STİLLERİ */
+footer {
+    background-color: #5a3e5c; 
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+/* Kategori Menüsü Genel Stilleri */
+.kategori-menusu {
+    background-color: #4a334c; 
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.kategori-menusu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.kategori-menusu ul li {
+    position: relative;
+}
+
+.kategori-menusu ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.kategori-menusu ul li a:hover {
+    background-color: #e64980; 
+}
+
+
+/* ALT MENÜ (DROPDOWN) STİLLERİ */
+.alt-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #5a3e5c; 
+    min-width: 180px;
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.alt-menu li {
+    border-bottom: 1px solid #7c5e7e; 
+}
+
+.alt-menu li a {
+    padding: 10px 15px;
+    color: #f0f0f0;
+}
+
+.alt-menu li a:hover {
+    background-color: #7c5e7e; 
+}
+
+
+.alt-menulu:hover > .alt-menu {
+    display: block;
+}
+
+/* SLIDER STİLLERİ */
+.slider-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+
+.slider-nav {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #f4e8f5; 
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #bfaabf;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #e64980; 
+}
+
+.urun-kart {
+    
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* ÜRÜN KARTINA FARE GELDİĞİNDE YAPILACAKLAR (KABARMA ETKİSİ) */
+.urun-kart:hover {
+    
+    transform: translateY(-5px); 
+    
+    
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); 
+    
+    
+    border: 1px solid #f783ac; 
+}
+
+
+.urun-kart:hover .sepete-ekle-btn {
+    background-color: #cc0066; 
+}

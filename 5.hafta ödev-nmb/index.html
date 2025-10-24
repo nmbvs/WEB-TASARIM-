@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NMB BURADA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header>
+        <div class="urun-kart">
+    <img src="indir.jpg" alt="Roman Kitabı Resmi"> 
+    <h3>Huzursuzluğun Kitabı</h3>
+    <p class="fiyat">150.00 TL</p>
+    <p class="aciklama">Fernando Pessoa'dan derin felsefi bir eser.</p>
+    <button class="sepete-ekle-btn" data-urun-id="1">Sepete Ekle</button>
+</div>
+        <h1>NMB BURADA</h1>
+        <div class="sepet-ozet">
+            <span>Sepetim (<span id="sepet-sayisi">0</span> Ürün)</span>
+            <button onclick="sepetiGoster()">Sepete Git</button>
+        </div>
+        <nav class="kategori-menusu">
+        <ul>
+            <li><a href="#">Ana Sayfa</a></li>
+            <li class="alt-menulu">
+                <a href="#">KİTAPLAR</a>
+                <ul class="alt-menu">
+                    <li><a href="#">Roman</a></li>
+                    <li><a href="#">Bilim Kurgu</a></li>
+                    <li><a href="#">Tarih</a></li>
+                    <li><a href="#">Çocuk Kitapları</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Elektronik</a></li>
+            <li><a href="#">Ev & Yaşam</a></li>
+            <li><a href="#">Kampanyalar</a></li>
+        </ul>
+    </nav>
+    </header>
+    <div class="slider-container">
+    <div class="slider">
+        <img src="k1.jpg" alt="Kampanya 1" class="slide active">
+        <img src="k2.jpg" alt="Kampanya 2" class="slide">
+        <img src="k3.jpg" alt="Kampanya 3" class="slide">
+    </div>
+    <div class="slider-nav">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+</div>
+
+    <main class="urun-listesi">
+        <div class="urun-kart">
+            <img src="ols.jpg" alt="Ürün 1 Resmi">
+            <h3>Kitap Adı 1</h3>
+            <p class="fiyat">150.00 TL</p>
+            <p class="aciklama">Çok satan, sürükleyici bir kitap.</p>
+            <button class="sepete-ekle-btn" data-urun-id="1">Sepete Ekle</button>
+        </div>
+
+        <div class="urun-kart">
+            <img src="klk.jpg" alt="Ürün 2 Resmi">
+            <h3>Kulaklık Modeli</h3>
+            <p class="fiyat">499.90 TL</p>
+            <p class="aciklama">Yüksek ses kalitesine sahip kablosuz kulaklık.</p>
+            <button class="sepete-ekle-btn" data-urun-id="2">Sepete Ekle</button>
+        </div>
+
+        <div class="urun-kart">
+        <img src="images.png" alt="Ürün 3 Resmi">
+        <h3>stateskop</h3>
+        <p class="fiyat">15000.00 TL</p>
+        <p class="aciklama">Kalbinin sesini dinle</p>
+        <button class="sepete-ekle-btn" data-urun-id="3">Sepete Ekle</button>
+    </div>
+
+    <div class="urun-kart">
+        <img src="pc.jpg" alt="Ürün 4 Resmi">
+        <h3>bilgisayar</h3>
+        <p class="fiyat">49999.90 TL</p>
+        <p class="aciklama">10 numara bilgisayar</p>
+        <button class="sepete-ekle-btn" data-urun-id="4">Sepete Ekle</button>
+    </div>
+    
+    
+    <div class="urun-kart">
+        <img src="gezer.jpg" alt="Ürün 5 Resmi">
+        <h3>gezer terlik</h3>
+        <p class="fiyat">220.00 TL</p>
+        <p class="aciklama">süper gezer terlik</p>
+        <button class="sepete-ekle-btn" data-urun-id="5">Sepete Ekle</button>
+    </div>
+    
+    <div class="urun-kart">
+        <img src="kast.jpg" alt="Ürün 6 Resmi">
+        <h3>kastamonu sarımsak</h3>
+        <p class="fiyat">370.00 TL</p>
+        <p class="aciklama">kastamonu taşköprü sarımsak geldi</p>
+        <button class="sepete-ekle-btn" data-urun-id="6">Sepete Ekle</button>
+    </div>
+
+        </main>
+
+    <footer>
+        <p>&copy; 2024 Basit Alışveriş Sayfası. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
